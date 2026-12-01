@@ -8,7 +8,7 @@ name = "Firefox SyncStorage"
 description.en = "Synchronize tabs, passwords, history etc. between your Firefox instances"
 description.fr = "Synchronisez for onglets, mot de passe, historique etc entre vos Firefox"
 
-version = "0.25.2~ynh2"
+version = "0.25.2~ynh3"
 
 maintainers = ["orhtej2"]
 
@@ -108,12 +108,12 @@ ram.runtime = "50M"
         in_subdir = false
 
         [resources.sources.uv]
-        amd64.url = "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-unknown-linux-gnu.tar.gz"
-        amd64.sha256 = "bf65ac1a0af10f92c522d91ac096c7c0a39657647b155577e7836c2cbbb4526c"
-        arm64.url = "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-unknown-linux-gnu.tar.gz"
-        arm64.sha256 = "14590f644805a6234ffe071154340669e38137f38e60aa9629690119704107d2"
-        armhf.url = "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-armv7-unknown-linux-gnueabihf.tar.gz"
-        armhf.sha256 = "ab7a68a76962f7403fe66418c4a005e0b17d822518f7fea9d3c1bd036e8f530f"
+        amd64.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-gnu.tar.gz"
+        amd64.sha256 = "0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee"
+        arm64.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-aarch64-unknown-linux-gnu.tar.gz"
+        arm64.sha256 = "33566e9a9736a658745e843cae59e9d749c46b370ec1a96394a1bbae4cfc64bc"
+        armhf.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-armv7-unknown-linux-gnueabihf.tar.gz"
+        armhf.sha256 = "3fce28697e213d9b63e8132ead143d0f739549c09b6c5933e5b752cc158f7403"
 
         in_subdir = true
 
