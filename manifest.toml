@@ -8,7 +8,7 @@ name = "Firefox SyncStorage"
 description.en = "Synchronize tabs, passwords, history etc. between your Firefox instances"
 description.fr = "Synchronisez for onglets, mot de passe, historique etc entre vos Firefox"
 
-version = "0.25.2~ynh2"
+version = "0.26.0~ynh2"
 
 maintainers = ["orhtej2"]
 
@@ -40,22 +40,22 @@ ram.runtime = "50M"
 
     [resources.sources]
         [resources.sources.main]
-        url = "https://github.com/mozilla-services/syncstorage-rs/archive/refs/tags/0.25.2.tar.gz"
-        sha256 = "73743cd4e8dbba86347b429a5ae6aa5f48ff11f7aa34f7d88d6faf9bd23613b5"
+        url = "https://github.com/mozilla-services/syncstorage-rs/archive/refs/tags/0.26.0.tar.gz"
+        sha256 = "a687e982386338420224b3b29ecb7af738f1ee0bb11ca01d645e881ea1e8d8f8"
         autoupdate.strategy = "latest_github_tag"
         autoupdate.needs_manual_tweaks = true
 
         [resources.sources.bookworm]
-        amd64.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.25.2-postgres/syncserver-0.25.2-bookworm-x86_64-unknown-linux-gnu.zst"
-        amd64.sha256 = "29d3deca9b17c0f6df20d177d4beb689710256fea303187533ffe7d7ee57bec2"
+        amd64.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.26.0-postgres/syncserver-0.26.0-bookworm-x86_64-unknown-linux-gnu.zst"
+        amd64.sha256 = "62193cebf2662575e16ab309851956ee3ee1351d4f66cf39000ee6cf9d9fd7e1"
         autoupdate.asset.amd64 = "syncserver-\\d+(\\.\\d+)+-bookworm-x86_64-unknown-linux-gnu.zst"
 
-        arm64.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.25.2-postgres/syncserver-0.25.2-bookworm-aarch64-unknown-linux-gnu.zst"
-        arm64.sha256 = "6bd84279ee7dddd30bb69391f6a525ab5c78aa2e51caa6e211bf612724397237"
+        arm64.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.26.0-postgres/syncserver-0.26.0-bookworm-aarch64-unknown-linux-gnu.zst"
+        arm64.sha256 = "8e7d9504870c86b5e0053a3f2af44d17f37f2078813b0747687330b7b6e5c208"
         autoupdate.asset.arm64 = "syncserver-\\d+(\\.\\d+)+-bookworm-aarch64-unknown-linux-gnu.zst"
 
-        armhf.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.25.2-postgres/syncserver-0.25.2-bookworm-armv7-unknown-linux-gnueabihf.zst"
-        armhf.sha256 = "7e3de743efbac3a0da4b55c394e541b6045f2cae0554de2422aa2b1353803fbd"
+        armhf.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.26.0-postgres/syncserver-0.26.0-bookworm-armv7-unknown-linux-gnueabihf.zst"
+        armhf.sha256 = "914008987a1280ae7dbcb35ac3387e2db6a28dcbc0716d544faebb8576af4871"
         autoupdate.asset.armhf = "syncserver-\\d+(\\.\\d+)+-bookworm-armv7-unknown-linux-gnueabihf.zst"
 
         autoupdate.strategy = "latest_github_release"
@@ -67,16 +67,16 @@ ram.runtime = "50M"
         prefetch = false
 
         [resources.sources.trixie]
-        amd64.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.25.2-postgres/syncserver-0.25.2-trixie-x86_64-unknown-linux-gnu.zst"
-        amd64.sha256 = "642e4241104c80055cec26d81f71e51644d4ecfedc9b8d1e8839773a31d2c1d4"
+        amd64.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.26.0-postgres/syncserver-0.26.0-trixie-x86_64-unknown-linux-gnu.zst"
+        amd64.sha256 = "9ed3684aceafefef8b2f7b1b41b8993ff7b1d7dfcd7fe87404f9b7e133dff3ea"
         autoupdate.asset.amd64 = "syncserver-\\d+(\\.\\d+)+-trixie-x86_64-unknown-linux-gnu.zst"
 
-        arm64.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.25.2-postgres/syncserver-0.25.2-trixie-aarch64-unknown-linux-gnu.zst"
-        arm64.sha256 = "29b4d9cce93ae037d15ca5324678508a3c3a39ac80fec207cc4b39636ef5ce30"
+        arm64.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.26.0-postgres/syncserver-0.26.0-trixie-aarch64-unknown-linux-gnu.zst"
+        arm64.sha256 = "2d14eedee21db6634aaf45892ac2e02c57bbb049d03cfed0f253abd0c1947696"
         autoupdate.asset.arm64 = "syncserver-\\d+(\\.\\d+)+-trixie-aarch64-unknown-linux-gnu.zst"
 
-        armhf.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.25.2-postgres/syncserver-0.25.2-trixie-armv7-unknown-linux-gnueabihf.zst"
-        armhf.sha256 = "2f29683ae0aa9e1fd6e2ef9fb4df772a06d9a39ae3bdc19a4d748af4ff3fa9bf"
+        armhf.url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.26.0-postgres/syncserver-0.26.0-trixie-armv7-unknown-linux-gnueabihf.zst"
+        armhf.sha256 = "09ed0ccf9568bd951e28bde75ec3ade9541a8e62af48c67652a17d8b723c24d9"
         autoupdate.asset.armhf = "syncserver-\\d+(\\.\\d+)+-trixie-armv7-unknown-linux-gnueabihf.zst"
 
         autoupdate.strategy = "latest_github_release"
@@ -108,12 +108,12 @@ ram.runtime = "50M"
         in_subdir = false
 
         [resources.sources.uv]
-        amd64.url = "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-unknown-linux-gnu.tar.gz"
-        amd64.sha256 = "bf65ac1a0af10f92c522d91ac096c7c0a39657647b155577e7836c2cbbb4526c"
-        arm64.url = "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-unknown-linux-gnu.tar.gz"
-        arm64.sha256 = "14590f644805a6234ffe071154340669e38137f38e60aa9629690119704107d2"
-        armhf.url = "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-armv7-unknown-linux-gnueabihf.tar.gz"
-        armhf.sha256 = "ab7a68a76962f7403fe66418c4a005e0b17d822518f7fea9d3c1bd036e8f530f"
+        amd64.url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz"
+        amd64.sha256 = "5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
+        arm64.url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-unknown-linux-gnu.tar.gz"
+        arm64.sha256 = "8c02faed8eca1fba99194a9ee56c4795ff78d894bb28559cc2898257d7a88fef"
+        armhf.url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-armv7-unknown-linux-gnueabihf.tar.gz"
+        armhf.sha256 = "56c065bfae8b4eec057c17cca41e83d8bd6838de9974646b038178de4e1dcca1"
 
         in_subdir = true
 
@@ -124,8 +124,8 @@ ram.runtime = "50M"
         autoupdate.asset.armhf = "^uv-armv7-unknown-linux-gnueabihf.tar.gz$"
 
         [resources.sources.requirements]
-        url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.25.2-postgres/syncserver-0.25.2-requirements.tar.zst"
-        sha256 = "395a5122268bd7f9a1e6a4c877b570209670817b6e254a35c494227103096a6e"
+        url = "https://github.com/YunoHost-Apps/syncstorage-rs-build/releases/download/syncserver-0.26.0-postgres/syncserver-0.26.0-requirements.tar.zst"
+        sha256 = "c61e201497963eeeae856628e2cb8033831a9c0fe899e80bd7a193db81284a1f"
         autoupdate.asset = "syncserver-\\d+(\\.\\d+)+-requirements\\.tar\\.zst"
 
         autoupdate.strategy = "latest_github_release"
